@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sahil Shaikh — Data Engineer | SQL, Python, Databricks, ETL</title>
+<meta name="description" content="Sahil Shaikh is a data engineer at TCS working with SQL, Python, Informatica, Fivetran, Teradata and Databricks. Pipelines, validation, reconciliation and monitoring.">
+<meta name="author" content="Sahil Shaikh">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sahil Shaikh — Data Engineer">
+<meta property="og:description" content="Data pipelines you can trust: ETL, validation, reconciliation and production monitoring.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E8EDF2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232747E8'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='800' font-size='28' text-anchor='middle' fill='white'%3ESS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Sahil Shaikh","jobTitle":"Data Engineer","worksFor":{"@type":"Organization","name":"Tata Consultancy Services"},"knowsAbout":["SQL","Python","PySpark","Databricks","ETL","Informatica PowerCenter","Fivetran","Teradata","Data warehousing"]}
+</script>
+<style>
+:root{
+  --bg:#E8EDF2;--panel:#F6F8FA;--panel2:#DDE5ED;--ink:#0C1A2B;--mute:#4E5F74;--line:#C3CEDA;
+  --cobalt:#2747E8;--cobalt-ink:#fff;--amber:#B86E00;--ok:#14794F;
+  --display:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;
+  --body:'IBM Plex Sans',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --r:6px;
+}
+[data-theme="dark"]{
+  --bg:#0A121C;--panel:#101C2A;--panel2:#162738;--ink:#E6EDF5;--mute:#8FA1B6;--line:#223347;
+  --cobalt:#8AA0FF;--cobalt-ink:#0A121C;--amber:#FFB547;--ok:#4FD39A;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body);-webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:var(--r);z-index:200}
+.skip:focus{left:8px}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+
+/* nav */
+.bar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{font:800 20px var(--display);letter-spacing:-.5px;text-decoration:none}
+.links{display:flex;gap:26px;font-size:15px}
+.links a{text-decoration:none;color:var(--mute);padding:4px 0;border-bottom:2px solid transparent}
+.links a:hover,.links a.on{color:var(--ink);border-color:var(--cobalt)}
+.tools{display:flex;gap:8px}
+.ib{border:1px solid var(--line);background:var(--panel);border-radius:var(--r);height:36px;min-width:36px;padding:0 12px;cursor:pointer;font-size:14px;display:inline-flex;align-items:center;gap:8px}
+.ib:hover{border-color:var(--cobalt)}
+kbd{font:500 12px var(--mono);border:1px solid var(--line);border-radius:4px;padding:1px 6px;background:var(--bg);color:var(--mute)}
+
+/* hero */
+.hero{padding:72px 0 28px}
+h1{font:800 clamp(40px,6.6vw,88px)/1 var(--display);letter-spacing:-.045em;margin:0;max-width:15ch}
+.hero-sub{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;margin-top:30px;align-items:end}
+.lead{font-size:19px;color:var(--mute);max-width:56ch;margin:0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:var(--r);border:1px solid var(--ink);background:transparent;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--panel2)}
+.btn.main{background:var(--cobalt);border-color:var(--cobalt);color:var(--cobalt-ink)}
+.btn.main:hover{filter:brightness(1.08)}
+
+/* simulator */
+.sim{margin-top:44px;border:1px solid var(--line);background:var(--panel);border-radius:10px;overflow:hidden}
+.sim-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);font-size:14px}
+.sim-head strong{font-family:var(--display);font-size:16px}
+.sim-ctl{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.sim-ctl label{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:13px}
+input[type=range]{accent-color:var(--cobalt);width:110px}
+.mini-btn{border:1px solid var(--line);background:var(--bg);border-radius:var(--r);padding:6px 12px;font-size:13px;cursor:pointer;font-weight:500}
+.mini-btn:hover{border-color:var(--cobalt)}
+.mini-btn.warn{border-color:var(--amber);color:var(--amber)}
+#sim{display:block;width:100%;cursor:default}
+.counts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.counts div{padding:12px 16px;border-right:1px solid var(--line)}
+.counts div:last-child{border:0}
+.counts b{display:block;font:700 26px var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.counts span{font-size:13px;color:var(--mute)}
+.counts .q b{color:var(--amber)}
+.counts .r b{color:var(--ok)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;padding:14px 16px;border-top:1px solid var(--line)}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:6px 14px;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.detail{padding:4px 16px 18px;min-height:96px}
+.detail h3{font:700 20px var(--display);margin:6px 0 4px;letter-spacing:-.02em}
+.detail p{margin:0;color:var(--mute);max-width:70ch}
+
+/* sections */
+.sec{padding:84px 0}
+.sec h2{font:800 clamp(30px,4.2vw,50px)/1.05 var(--display);letter-spacing:-.04em;margin:0 0 14px;max-width:20ch}
+.sec .intro{color:var(--mute);max-width:60ch;margin:0 0 40px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);margin-top:56px}
+.facts div{padding:16px 16px 0 0}
+.facts dt{font-size:13px;color:var(--mute)}
+.facts dd{margin:2px 0 0;font:700 19px/1.25 var(--display);letter-spacing:-.01em}
+
+/* principles */
+.rows{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(180px,.8fr) 2fr;gap:30px;padding:24px 0;border-bottom:1px solid var(--line)}
+.row h3{font:700 22px/1.2 var(--display);letter-spacing:-.02em;margin:0}
+.row p{margin:0;color:var(--mute);max-width:62ch}
+
+/* stack */
+.stack{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--ink)}
+.stack>div{padding:22px 24px 8px 0}
+.stack>div+div{padding-left:24px;border-left:1px solid var(--line)}
+.stack h3{font:700 19px var(--display);margin:0 0 2px}
+.stack small{color:var(--mute);display:block;margin-bottom:14px;font-size:14px}
+.stack ul{list-style:none;margin:0;padding:0}
+.stack li{padding:7px 0;border-top:1px dashed var(--line);font-size:16px}
+.also{margin-top:26px;color:var(--mute);font-size:15px}
+
+/* code */
+.code{border:1px solid var(--line);border-radius:10px;background:var(--panel);overflow:hidden}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);background:var(--panel2);padding:6px 6px 0;overflow-x:auto}
+.tab{border:0;background:transparent;padding:9px 16px;border-radius:8px 8px 0 0;cursor:pointer;font-size:14px;font-weight:500;color:var(--mute);white-space:nowrap}
+.tab[aria-selected=true]{background:var(--panel);color:var(--ink)}
+.code-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;font-size:14px;color:var(--mute)}
+pre{margin:0;padding:6px 16px 20px;overflow-x:auto;font:400 14px/1.7 var(--mono);color:var(--ink);tab-size:2}
+.k{color:var(--cobalt);font-weight:500}.c{color:var(--mute);font-style:italic}.s{color:var(--ok)}
+
+/* experience */
+.exp{display:grid;grid-template-columns:minmax(180px,.8fr) 2fr;gap:30px;padding:28px 0;border-top:1px solid var(--ink)}
+.exp+.exp{border-top:1px solid var(--line)}
+.exp h3{font:700 22px/1.2 var(--display);margin:0;letter-spacing:-.02em}
+.exp .when{color:var(--mute);font-size:15px;margin-top:4px}
+.exp ul{margin:0;padding-left:20px;color:var(--mute);max-width:64ch}
+.exp li{margin-bottom:8px}
+.exp li::marker{color:var(--cobalt)}
+
+/* projects */
+.proj{display:grid;grid-template-columns:minmax(180px,.8fr) 2fr auto;gap:30px;align-items:start;padding:28px 0;border-top:1px solid var(--line);width:100%;background:none;border-left:0;border-right:0;border-bottom:0;text-align:left;cursor:pointer;color:inherit}
+.projs{border-bottom:1px solid var(--line)}
+.projs .proj:first-child{border-top:1px solid var(--ink)}
+.proj h3{font:700 clamp(24px,3vw,34px)/1.1 var(--display);letter-spacing:-.03em;margin:0}
+.proj .kind{color:var(--mute);font-size:14px;margin-top:6px}
+.proj p{margin:0;color:var(--mute);max-width:58ch}
+.proj .go{font-size:14px;font-weight:600;color:var(--cobalt);padding-top:6px;white-space:nowrap}
+.proj:hover h3{color:var(--cobalt)}
+.learn{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.learn div{border-left:2px solid var(--cobalt);padding-left:16px}
+.learn h3{font:700 18px var(--display);margin:0 0 4px}
+.learn p{margin:0;color:var(--mute);font-size:15px}
+
+/* contact */
+.contact{background:var(--ink);color:var(--bg);border-radius:12px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:end}
+.contact h2{color:var(--bg);margin:0;max-width:14ch}
+.contact p{margin:12px 0 0;opacity:.75;max-width:46ch}
+.contact .cta{justify-content:flex-start;flex-direction:column;align-items:stretch}
+.contact .btn{border-color:var(--bg);color:var(--bg);justify-content:center}
+.contact .btn:hover{background:#ffffff1c}
+.contact .btn.main{background:var(--bg);color:var(--ink)}
+footer{padding:36px 0 48px;color:var(--mute);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* dialogs */
+dialog{border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);padding:0;width:min(640px,92vw);max-height:86vh;box-shadow:0 30px 80px #0006}
+dialog::backdrop{background:#0A121C99;backdrop-filter:blur(3px)}
+.d-in{padding:28px;overflow:auto;max-height:84vh}
+.d-in h3{font:800 30px/1.1 var(--display);letter-spacing:-.03em;margin:0 0 4px}
+.d-in .kind{color:var(--mute);margin:0 0 18px}
+.d-in h4{font:700 16px var(--display);margin:20px 0 6px}
+.d-in ul{margin:0;padding-left:20px;color:var(--mute)}
+.d-in li{margin-bottom:5px}
+.d-x{float:right}
+.pal-in{padding:0}
+.pal input{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;padding:18px 20px;font:500 17px var(--body);color:var(--ink);outline:none}
+.pal ul{list-style:none;margin:0;padding:8px;max-height:50vh;overflow:auto}
+.pal li button{width:100%;text-align:left;border:0;background:transparent;border-radius:var(--r);padding:10px 12px;cursor:pointer;font-size:16px;display:flex;justify-content:space-between}
+.pal li button:hover,.pal li button:focus{background:var(--panel2);outline:none}
+.pal li span{color:var(--mute);font-size:13px}
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:var(--r);font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:300}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:880px){
+  .links{display:none}
+  .hero-sub,.contact{grid-template-columns:1fr}
+  .cta{justify-content:flex-start}
+  .facts{grid-template-columns:1fr 1fr}
+  .stack{grid-template-columns:1fr}
+  .stack>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:22px}
+  .row,.exp{grid-template-columns:1fr;gap:8px}
+  .proj{grid-template-columns:1fr;gap:10px}
+  .learn{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .counts{grid-template-columns:1fr 1fr}
+  .counts div:nth-child(2){border-right:0}
+  .counts div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .hero{padding-top:48px}
+  .kbd-hint{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.bar,.sim,.cta,.tools,.code-top button,.tabs{display:none}body{background:#fff;color:#000}.contact{background:#fff;color:#000;border:1px solid #000}.contact h2,.contact p{color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="logo" href="#top" aria-label="Sahil Shaikh, top of page">Sahil Shaikh</a>
+    <nav class="links" aria-label="Sections">
+      <a href="#work">How I work</a><a href="#stack">Stack</a><a href="#code">Code</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="tools">
+      <button class="ib" id="openPal" type="button" aria-label="Open quick jump menu">Jump <kbd class="kbd-hint">Ctrl K</kbd></button>
+      <button class="ib" id="theme" type="button" aria-label="Switch colour theme">◐</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap hero" id="top">
+  <h1>Data you can trust, end to end.</h1>
+  <div class="hero-sub">
+    <p class="lead">I'm Sahil, a data engineer at TCS. I work on ETL, SQL validation, reconciliation and production monitoring across enterprise platforms, and I'm building depth in Databricks and PySpark.</p>
+    <div class="cta">
+      <a class="btn main" href="#projects">See my work</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+
+  <section class="sim" aria-labelledby="simTitle">
+    <div class="sim-head">
+      <strong id="simTitle">Watch a pipeline run</strong>
+      <div class="sim-ctl">
+        <button class="mini-btn" id="runBtn" type="button">Pause</button>
+        <button class="mini-btn warn" id="badBtn" type="button">Send a bad record</button>
+        <label>Speed <input id="speed" type="range" min="0.5" max="3" step="0.25" value="1" aria-label="Simulation speed"></label>
+      </div>
+    </div>
+    <canvas id="sim" aria-hidden="true"></canvas>
+    <div class="counts" aria-live="off">
+      <div><b id="cIn">0</b><span>Records received</span></div>
+      <div><b id="cLd">0</b><span>Loaded to warehouse</span></div>
+      <div class="q"><b id="cQ">0</b><span>Quarantined with a reason</span></div>
+      <div class="r"><b id="cR">✓</b><span id="cRs">Received = loaded + quarantined + in flight</span></div>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Pipeline stages"></div>
+    <div class="detail" id="detail" aria-live="polite"></div>
+  </section>
+
+  <dl class="facts">
+    <div><dt>Role</dt><dd>Data engineer, TCS</dd></div>
+    <div><dt>In industry</dt><dd id="tenure">Since Apr 2024</dd></div>
+    <div><dt>Daily tools</dt><dd>SQL, Python, Informatica, Teradata</dd></div>
+    <div><dt>Building depth in</dt><dd>Databricks, PySpark, cloud</dd></div>
+  </dl>
+</div>
+
+<section class="sec wrap" id="work">
+  <h2>What I care about in a pipeline</h2>
+  <p class="intro">Moving data is the easy part. These four habits are what make a pipeline dependable on a bad day.</p>
+  <div class="rows">
+    <div class="row"><h3>Validate at the edges</h3><p>Check data when it arrives and again before it is used. Records that break a rule go to quarantine with a reason attached, so nothing disappears silently.</p></div>
+    <div class="row"><h3>Reconcile, don't assume</h3><p>Row counts and amounts are compared between source, staging and warehouse. A load only counts as finished when the numbers agree.</p></div>
+    <div class="row"><h3>Monitor like it's production</h3><p>Scheduled jobs get watched, failures get traced to a cause, and the fix is written down so the same alert doesn't cost time twice.</p></div>
+    <div class="row"><h3>Keep it readable</h3><p>Clear naming, small steps and notes on why a rule exists. The next engineer should be able to follow the flow without asking me.</p></div>
+  </div>
+</section>
+
+<section class="sec wrap" id="stack">
+  <h2>Tools I work with</h2>
+  <p class="intro">Grouped by how I use them today, not by how many logos I can fit on a page.</p>
+  <div class="stack">
+    <div><h3>In production</h3><small>Used in my day-to-day work</small><ul><li>SQL</li><li>Python</li><li>Informatica PowerCenter</li><li>Teradata</li><li>Fivetran</li><li>Linux</li></ul></div>
+    <div><h3>Building depth</h3><small>Hands-on, growing fast</small><ul><li>Databricks</li><li>PySpark</li><li>Data warehousing design</li><li>Data validation frameworks</li></ul></div>
+    <div><h3>Learning next</h3><small>Active study</small><ul><li>Cloud computing fundamentals</li><li>Data architecture patterns</li><li>Relational and non-relational stores</li><li>Distributed processing</li></ul></div>
+  </div>
+  <p class="also">Also work with Salesforce, ServiceNow and Jira for incident and change workflows.</p>
+</section>
+
+<section class="sec wrap" id="code">
+  <h2>Patterns I reach for</h2>
+  <p class="intro">Short, illustrative examples of the checks and transforms behind the pipeline above. Table names are generic.</p>
+  <div class="code">
+    <div class="tabs" role="tablist" aria-label="Code examples">
+      <button class="tab" role="tab" aria-selected="true" data-i="0" id="t0" aria-controls="codepane">Reconcile counts (SQL)</button>
+      <button class="tab" role="tab" aria-selected="false" data-i="1" id="t1" aria-controls="codepane" tabindex="-1">Latest record per key (SQL)</button>
+      <button class="tab" role="tab" aria-selected="false" data-i="2" id="t2" aria-controls="codepane" tabindex="-1">Quarantine bad rows (PySpark)</button>
+    </div>
+    <div class="code-top"><span id="codeNote"></span><button class="mini-btn" id="copyCode" type="button">Copy</button></div>
+    <pre id="codepane" role="tabpanel" aria-labelledby="t0" tabindex="0"><code id="codeEl"></code></pre>
+  </div>
+</section>
+
+<section class="sec wrap" id="experience">
+  <h2>Experience</h2>
+  <p class="intro">&nbsp;</p>
+  <div class="exp">
+    <div><h3>Tata Consultancy Services</h3><div class="when">Apr 2024 to present<br>Data and enterprise technology operations</div></div>
+    <ul>
+      <li>Support ETL workflows and SQL-based data tasks across enterprise data platforms.</li>
+      <li>Monitor scheduled production jobs and trace failures to their cause.</li>
+      <li>Validate and reconcile data between source and target systems.</li>
+      <li>Work with Informatica PowerCenter, Fivetran, Teradata and Databricks in a production setting.</li>
+    </ul>
+  </div>
+  <div class="exp">
+    <div><h3>Bachelor of Computer Science</h3><div class="when">Completed 2023</div></div>
+    <ul><li>Computer science foundation, followed by hands-on learning in modern data engineering and cloud.</li></ul>
+  </div>
+</section>
+
+<section class="sec wrap" id="projects">
+  <h2>Data engineering projects</h2>
+  <p class="intro">Reference builds that mirror the pipelines I support at work, using generic sample data. Select one for the design and stack.</p>
+  <div class="projs">
+    <button class="proj" type="button" data-p="lake"><div><h3>Medallion Lakehouse Pipeline</h3><div class="kind">Databricks, PySpark, Delta Lake</div></div><p>Raw order data moves through bronze, silver and gold layers, with bad rows quarantined and counts reconciled between layers.</p><span class="go">Read more</span></button>
+    <button class="proj" type="button" data-p="recon"><div><h3>Reconciliation Toolkit</h3><div class="kind">SQL, Teradata, Python</div></div><p>Reusable checks that prove source and warehouse agree, and pinpoint where they do not.</p><span class="go">Read more</span></button>
+    <button class="proj" type="button" data-p="dq"><div><h3>Data Quality Quarantine Framework</h3><div class="kind">PySpark, Python</div></div><p>Config-driven validation rules. Failing rows are kept with the rule they broke and can be reprocessed after a fix.</p><span class="go">Read more</span></button>
+    <button class="proj" type="button" data-p="incr"><div><h3>Incremental Load with Change Detection</h3><div class="kind">SQL, Python</div></div><p>Load only what changed since the last run, and get the same result if the job runs twice.</p><span class="go">Read more</span></button>
+  </div>
+  <div class="learn">
+    <div><h3>Modern data engineering</h3><p>Cloud fundamentals, data architecture, relational and non-relational databases, analytics and Databricks.</p></div>
+    <div><h3>Python and PySpark</h3><p>Data transformation, scalable processing and maintainable workflows.</p></div>
+    <div><h3>Production habits</h3><p>Validation, reconciliation and monitoring patterns I want in every pipeline I touch.</p></div>
+  </div>
+</section>
+
+<section class="sec wrap" id="contact">
+  <div class="contact">
+    <div><h2>Let's talk data.</h2><p>Open to conversations about data engineering roles, collaboration and learning. LinkedIn is the quickest way to reach me.</p></div>
+    <div class="cta">
+      <a class="btn main" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">Message me on LinkedIn</a>
+      <button class="btn" id="copyBio" type="button">Copy my short bio</button>
+      <button class="btn" id="share" type="button">Share this page</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap"><div class="foot"><span>© <span id="yr"></span> Sahil Shaikh</span><span>Press Ctrl K to jump anywhere</span></div></footer>
+
+<dialog id="pd" aria-labelledby="pdT"><div class="d-in"><button class="ib d-x" id="pdX" type="button" aria-label="Close details">Close</button><div id="pdBody"></div></div></dialog>
+<dialog id="pal" class="pal" aria-label="Quick jump"><div class="pal-in"><input id="palIn" type="text" placeholder="Jump to a section or action" aria-label="Search sections and actions" autocomplete="off"><ul id="palList"></ul></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var root=document.documentElement;
+
+/* ---------- theme ---------- */
+function setTheme(t){root.setAttribute('data-theme',t);try{localStorage.setItem('ss-theme',t)}catch(e){}var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#0A121C':'#E8EDF2';cacheColors()}
+var saved=null;try{saved=localStorage.getItem('ss-theme')}catch(e){}
+var initial=saved||((window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light');
+$('#theme').addEventListener('click',function(){setTheme(root.getAttribute('data-theme')==='dark'?'light':'dark')});
+
+/* ---------- toast ---------- */
+var toast=$('#toast'),tt;
+function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show')},2200)}
+function copy(text,msg){
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){say(msg)},function(){fallback()})}else fallback();
+  function fallback(){var a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');say(msg)}catch(e){say('Copy failed. Select the text manually.')}document.body.removeChild(a)}
+}
+
+/* ---------- tenure + year ---------- */
+var now=new Date(),mo=(now.getFullYear()-2024)*12+(now.getMonth()-3);
+if(mo>=1){var y=Math.floor(mo/12),m=mo%12;$('#tenure').textContent=(y?y+' yr'+(y>1?'s':'')+' ':'')+(m?m+' mo'+(m>1?'s':''):'')+(y||m?'':'Since Apr 2024');}
+$('#yr').textContent=now.getFullYear();
+
+/* ---------- pipeline simulator ---------- */
+var stages=[
+ {n:'Sources',s:'Apps, files, databases',d:'Operational systems, files and databases. Everything downstream depends on knowing what was sent, so counts are recorded right here at the start.'},
+ {n:'Fivetran',s:'Ingest',d:'Managed ingestion tooling I work with in production support. The question at this stage: did everything the source sent actually land?'},
+ {n:'Informatica',s:'Transform and validate',d:'PowerCenter workflows apply business rules. A record that breaks a rule is sent to quarantine with a reason instead of being dropped, so it can be fixed and reloaded.'},
+ {n:'Teradata',s:'Warehouse',d:'The warehouse layer. This is where SQL validation and reconciliation compare staging against the warehouse, and where scheduled loads are monitored.'},
+ {n:'Databricks',s:'Process at scale',d:'Distributed processing with Python and PySpark. This is the area where I am actively building depth.'},
+ {n:'Analytics',s:'Reports and models',d:'Reports and downstream users consume trusted data. If a number looks wrong, the trail back through each stage is documented.'}
+];
+var QI=2,n=stages.length;
+var cv=$('#sim'),cx=cv.getContext('2d');
+var W=0,H=0,vert=false,P=[],QP={x:0,y:0},BW=100,BH=54,C={};
+var parts=[],ing=0,ld=0,qr=0,acc=0,last=0,run=!reduce,speed=1,sel=2,hover=-1;
+
+function cacheColors(){var s=getComputedStyle(root);function g(v){return s.getPropertyValue(v).trim()}
+  C={bg:g('--bg'),panel:g('--panel'),ink:g('--ink'),mute:g('--mute'),line:g('--line'),cobalt:g('--cobalt'),amber:g('--amber'),ok:g('--ok'),cink:g('--cobalt-ink')}}
+function layout(){
+  var dpr=window.devicePixelRatio||1;W=cv.clientWidth||600;vert=W<640;
+  if(vert){H=n*76+70;BW=Math.min(190,W*.5);BH=46}else{H=250;BW=Math.max(78,Math.min(124,(W-48)/n-16));BH=56}
+  cv.style.height=H+'px';cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);cx.setTransform(dpr,0,0,dpr,0,0);
+  P=[];
+  for(var i=0;i<n;i++){
+    if(vert)P.push({x:W*.34,y:44+i*76});
+    else P.push({x:BW/2+24+i*((W-BW-48)/(n-1)),y:86});
+  }
+  QP=vert?{x:W*.8,y:P[QI].y}:{x:P[QI].x,y:H-52};
+}
+function rr(x,y,w,h,r){cx.beginPath();cx.moveTo(x+r,y);cx.arcTo(x+w,y,x+w,y+h,r);cx.arcTo(x+w,y+h,x,y+h,r);cx.arcTo(x,y+h,x,y,r);cx.arcTo(x,y,x+w,y,r);cx.closePath()}
+function at(p){var i=Math.min(n-2,Math.floor(p)),f=p-i,a=P[i],b=P[i+1];return{x:a.x+(b.x-a.x)*f,y:a.y+(b.y-a.y)*f}}
+function spawn(bad){parts.push({p:0,bad:!!bad||Math.random()<.07,q:-1,lane:(Math.random()-.5)*(vert?20:22),done:0});ing++}
+function step(dt){
+  acc+=dt*speed;
+  while(acc>430){acc-=430;spawn(false)}
+  for(var k=0;k<parts.length;k++){var o=parts[k];
+    if(o.q>=0){o.q+=dt*speed/800;if(o.q>=1){o.done=1;qr++}}
+    else{var prev=o.p;o.p+=dt*speed/700;
+      if(o.bad&&prev<QI&&o.p>=QI){o.p=QI;o.q=0}
+      else if(o.p>=n-1){o.done=1;ld++}}}
+  parts=parts.filter(function(o){return !o.done});
+}
+function draw(){
+  cx.clearRect(0,0,W,H);
+  cx.lineWidth=2;cx.strokeStyle=C.line;cx.beginPath();
+  for(var i=0;i<n;i++){if(i)cx.lineTo(P[i].x,P[i].y);else cx.moveTo(P[i].x,P[i].y)}cx.stroke();
+  cx.setLineDash([5,5]);cx.strokeStyle=C.amber;cx.beginPath();cx.moveTo(P[QI].x,P[QI].y);cx.lineTo(QP.x,QP.y);cx.stroke();cx.setLineDash([]);
+  /* quarantine box */
+  var qw=vert?Math.min(130,W*.34):BW,qh=vert?46:42;
+  rr(QP.x-qw/2,QP.y-qh/2,qw,qh,8);cx.fillStyle=C.panel;cx.fill();cx.setLineDash([4,4]);cx.strokeStyle=C.amber;cx.lineWidth=1.5;cx.stroke();cx.setLineDash([]);
+  cx.fillStyle=C.amber;cx.font='600 13px "IBM Plex Sans",system-ui,sans-serif';cx.textAlign='center';cx.textBaseline='middle';
+  cx.fillText('Quarantine',QP.x,QP.y-6);cx.font='400 11px "IBM Plex Sans",system-ui,sans-serif';cx.fillText('rejected + reason',QP.x,QP.y+10);
+  /* stages */
+  for(var j=0;j<n;j++){
+    var p=P[j],on=j===sel,hv=j===hover;
+    rr(p.x-BW/2,p.y-BH/2,BW,BH,8);
+    cx.fillStyle=on?C.ink:C.panel;cx.fill();cx.lineWidth=on||hv?2:1.5;cx.strokeStyle=on?C.ink:(hv?C.cobalt:C.line);cx.stroke();
+    cx.fillStyle=on?C.bg:C.ink;cx.font='700 '+(vert?15:13)+'px "Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif';cx.textAlign='center';cx.textBaseline='middle';
+    cx.fillText(stages[j].n,p.x,p.y-7);
+    cx.fillStyle=on?C.bg:C.mute;cx.font='400 '+(vert?12:10.5)+'px "IBM Plex Sans",system-ui,sans-serif';
+    var sub=stages[j].s;if(!vert&&BW<100&&sub.length>12)sub=sub.split(',')[0].split(' ')[0];
+    cx.fillText(sub,p.x,p.y+11);
+  }
+  /* records */
+  for(var k=0;k<parts.length;k++){var o=parts[k],pos;
+    if(o.q>=0){var e=o.q<.5?2*o.q*o.q:1-Math.pow(-2*o.q+2,2)/2;pos={x:P[QI].x+(QP.x-P[QI].x)*e,y:P[QI].y+(QP.y-P[QI].y)*e};}
+    else pos=at(o.p);
+    var x=pos.x+(vert?o.lane:0),y=pos.y+(vert?0:o.lane);
+    var bad=o.bad&&(o.q>=0||o.p>=QI-.35);
+    cx.beginPath();cx.fillStyle=o.bad&&o.p>=QI-.35?C.amber:C.cobalt;
+    if(o.bad&&o.p>=QI-.35){cx.rect(x-4.5,y-4.5,9,9)}else cx.arc(x,y,4.5,0,6.283);
+    cx.fill();
+  }
+}
+var els={cIn:$('#cIn'),cLd:$('#cLd'),cQ:$('#cQ'),cR:$('#cR'),cRs:$('#cRs')},prevTxt={};
+function put(k,v){if(prevTxt[k]!==v){prevTxt[k]=v;els[k].textContent=v}}
+function counts(){var fl=ing-ld-qr;put('cIn',String(ing));put('cLd',String(ld));put('cQ',String(qr));
+  put('cR',fl===0?'✓':'…');put('cRs',fl===0?'Balanced: received = loaded + quarantined':'In flight: '+fl+' (received = loaded + quarantined + in flight)')}
+function frame(t){
+  var dt=Math.min(50,t-(last||t));last=t;
+  if(run)step(dt);
+  draw();counts();requestAnimationFrame(frame)
+}
+function selectStage(i){sel=i;$$('.chip').forEach(function(c,k){c.setAttribute('aria-pressed',k===i?'true':'false')});
+  $('#detail').innerHTML='<h3>'+stages[i].n+' <span style="color:var(--mute);font-weight:500;font-size:16px">· '+stages[i].s+'</span></h3><p>'+stages[i].d+'</p>'}
+var chips=$('#chips');
+stages.forEach(function(s,i){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=s.n;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){selectStage(i)});chips.appendChild(b)});
+function hit(e){var r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+  for(var i=0;i<n;i++){if(Math.abs(x-P[i].x)<=BW/2&&Math.abs(y-P[i].y)<=BH/2)return i}return -1}
+cv.addEventListener('mousemove',function(e){var h=hit(e);if(h!==hover){hover=h;cv.style.cursor=h>=0?'pointer':'default'}});
+cv.addEventListener('mouseleave',function(){hover=-1});
+cv.addEventListener('click',function(e){var h=hit(e);if(h>=0)selectStage(h)});
+$('#runBtn').addEventListener('click',function(){run=!run;this.textContent=run?'Pause':'Run'});
+$('#badBtn').addEventListener('click',function(){spawn(true);if(!run){run=true;$('#runBtn').textContent='Pause'}});
+$('#speed').addEventListener('input',function(){speed=parseFloat(this.value)||1});
+if(reduce)$('#runBtn').textContent='Run';
+cacheColors();setTheme(initial);layout();selectStage(2);
+for(var s0=0;s0<5;s0++){spawn(false);parts[parts.length-1].p=s0*1.1}
+if(reduce){ing=0}
+requestAnimationFrame(frame);
+var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(layout,120)});
+
+/* ---------- code tabs ---------- */
+var snippets=[
+{note:'Compare row counts and totals between staging and the warehouse, by load date. Any returned row is a mismatch to investigate.',
+ code:'<span class="c">-- Source vs warehouse: show only dates that disagree</span>\n<span class="k">SELECT</span> s.load_date,\n       s.row_cnt            <span class="k">AS</span> source_rows,\n       t.row_cnt            <span class="k">AS</span> target_rows,\n       s.row_cnt - t.row_cnt <span class="k">AS</span> row_diff,\n       s.amt_sum - t.amt_sum <span class="k">AS</span> amount_diff\n<span class="k">FROM</span>  (<span class="k">SELECT</span> load_date, <span class="k">COUNT</span>(*) row_cnt, <span class="k">SUM</span>(amount) amt_sum\n       <span class="k">FROM</span> stg.orders <span class="k">GROUP BY</span> 1) s\n<span class="k">JOIN</span>  (<span class="k">SELECT</span> load_date, <span class="k">COUNT</span>(*) row_cnt, <span class="k">SUM</span>(amount) amt_sum\n       <span class="k">FROM</span> dw.orders  <span class="k">GROUP BY</span> 1) t\n  <span class="k">ON</span>  s.load_date = t.load_date\n<span class="k">WHERE</span> s.row_cnt &lt;&gt; t.row_cnt\n   <span class="k">OR</span> s.amt_sum &lt;&gt; t.amt_sum\n<span class="k">ORDER BY</span> s.load_date <span class="k">DESC</span>;',
+ raw:'-- Source vs warehouse: show only dates that disagree\nSELECT s.load_date,\n       s.row_cnt            AS source_rows,\n       t.row_cnt            AS target_rows,\n       s.row_cnt - t.row_cnt AS row_diff,\n       s.amt_sum - t.amt_sum AS amount_diff\nFROM  (SELECT load_date, COUNT(*) row_cnt, SUM(amount) amt_sum\n       FROM stg.orders GROUP BY 1) s\nJOIN  (SELECT load_date, COUNT(*) row_cnt, SUM(amount) amt_sum\n       FROM dw.orders  GROUP BY 1) t\n  ON  s.load_date = t.load_date\nWHERE s.row_cnt <> t.row_cnt\n   OR s.amt_sum <> t.amt_sum\nORDER BY s.load_date DESC;'},
+{note:'Keep only the newest version of each customer before loading. Works in Teradata and Databricks SQL.',
+ code:'<span class="c">-- Latest record per key, no subquery needed</span>\n<span class="k">SELECT</span> *\n<span class="k">FROM</span>   stg.customers\n<span class="k">QUALIFY</span> <span class="k">ROW_NUMBER</span>() <span class="k">OVER</span> (\n         <span class="k">PARTITION BY</span> customer_id\n         <span class="k">ORDER BY</span> updated_at <span class="k">DESC</span>\n       ) = 1;',
+ raw:'-- Latest record per key, no subquery needed\nSELECT *\nFROM   stg.customers\nQUALIFY ROW_NUMBER() OVER (\n         PARTITION BY customer_id\n         ORDER BY updated_at DESC\n       ) = 1;'},
+{note:'Deduplicate, split valid from invalid rows, and route the invalid ones to a quarantine table instead of dropping them.',
+ code:'<span class="k">from</span> pyspark.sql <span class="k">import</span> functions <span class="k">as</span> F, Window\n\nw = Window.partitionBy(<span class="s">"customer_id"</span>).orderBy(F.col(<span class="s">"updated_at"</span>).desc())\n\nlatest = (spark.table(<span class="s">"bronze.customers"</span>)\n          .withColumn(<span class="s">"rn"</span>, F.row_number().over(w))\n          .filter(<span class="s">"rn = 1"</span>).drop(<span class="s">"rn"</span>))\n\nvalid_email = F.col(<span class="s">"email"</span>).rlike(<span class="s">r"^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"</span>)\ngood = latest.filter(valid_email)\nbad  = latest.filter(~valid_email | F.col(<span class="s">"email"</span>).isNull()) \\\n             .withColumn(<span class="s">"reject_reason"</span>, F.lit(<span class="s">"invalid_email"</span>))\n\ngood.write.mode(<span class="s">"overwrite"</span>).saveAsTable(<span class="s">"silver.customers"</span>)\nbad.write.mode(<span class="s">"append"</span>).saveAsTable(<span class="s">"quarantine.customers"</span>)',
+ raw:'from pyspark.sql import functions as F, Window\n\nw = Window.partitionBy("customer_id").orderBy(F.col("updated_at").desc())\n\nlatest = (spark.table("bronze.customers")\n          .withColumn("rn", F.row_number().over(w))\n          .filter("rn = 1").drop("rn"))\n\nvalid_email = F.col("email").rlike(r"^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$")\ngood = latest.filter(valid_email)\nbad  = latest.filter(~valid_email | F.col("email").isNull()) \\\n             .withColumn("reject_reason", F.lit("invalid_email"))\n\ngood.write.mode("overwrite").saveAsTable("silver.customers")\nbad.write.mode("append").saveAsTable("quarantine.customers")'}
+];
+var cur=0,tabs=$$('.tab');
+function showTab(i,focus){cur=i;tabs.forEach(function(t,k){t.setAttribute('aria-selected',k===i?'true':'false');t.tabIndex=k===i?0:-1});
+  $('#codeEl').innerHTML=snippets[i].code;$('#codeNote').textContent=snippets[i].note;$('#codepane').setAttribute('aria-labelledby','t'+i);if(focus)tabs[i].focus()}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){showTab(i)});
+  t.addEventListener('keydown',function(e){if(e.key==='ArrowRight')showTab((cur+1)%tabs.length,true);if(e.key==='ArrowLeft')showTab((cur+tabs.length-1)%tabs.length,true)})});
+$('#copyCode').addEventListener('click',function(){copy(snippets[cur].raw,'Code copied')});
+showTab(0);
+
+/* ---------- projects ---------- */
+var projects={
+ lake:{t:"Medallion Lakehouse Pipeline",k:"Databricks, PySpark, Delta Lake",a:"Raw order data flows through bronze, silver and gold layers, so each step has one job and every layer can be rebuilt from the one before it.",f:["Bronze: land raw files as they arrive, with load metadata", "Silver: deduplicate, enforce types, route bad rows to quarantine", "Gold: business-ready aggregates for reporting", "Reconciliation counts between each layer", "Idempotent reruns so a failed job restarts safely"],b:"Databricks notebooks, PySpark and Delta tables, on a generic sample dataset."},
+ recon:{t:"Reconciliation Toolkit",k:"SQL, Teradata, Python",a:"A reusable set of checks that proves source and warehouse agree, and shows exactly where they do not.",f:["Row counts and amount totals by load date", "Null and duplicate key checks", "Column checksums for sample comparison", "A mismatch report ready to hand to a support team", "Parameterised SQL, so a new table is a config change"],b:"SQL in the Teradata dialect, with Python to run the checks and write the report."},
+ dq:{t:"Data Quality Quarantine Framework",k:"PySpark, Python",a:"Validation rules live in a config file instead of in code. Failing rows are kept, labelled with the rule they broke, and can be reprocessed once fixed.",f:["Rules for nulls, formats, ranges and reference checks", "Reject reason stored beside every quarantined row", "Summary table of pass and fail counts per run", "A reprocess path for corrected records"],b:"PySpark with Delta tables. Rules are defined in JSON."},
+ incr:{t:"Incremental Load with Change Detection",k:"SQL, Python",a:"Load only what changed since the last run, and make sure running the job twice gives the same result.",f:["Watermark column tracked in a control table", "MERGE-style upsert for inserts and updates", "Soft-delete handling for rows removed at the source", "Run log with start, end, row counts and status", "Safe rerun after a failure, with no duplicates"],b:"SQL upsert pattern, a control table, and a Python wrapper for scheduling and logging."}
+};
+var pd=$('#pd');
+function openDlg(d){if(d.showModal)d.showModal();else d.setAttribute('open','')}
+function closeDlg(d){if(d.close)d.close();else d.removeAttribute('open')}
+$$('.proj').forEach(function(b){b.addEventListener('click',function(){
+  var p=projects[b.dataset.p];
+  $('#pdBody').innerHTML='<h3 id="pdT">'+p.t+'</h3><p class="kind">'+p.k+'</p><p>'+p.a+'</p><h4>What it covers</h4><ul>'+p.f.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><h4>Stack</h4><p style="color:var(--mute);margin:0">'+p.b+'</p>';
+  openDlg(pd)})});
+$('#pdX').addEventListener('click',function(){closeDlg(pd)});
+[pd,$('#pal')].forEach(function(d){d.addEventListener('click',function(e){if(e.target===d)closeDlg(d)})});
+
+/* ---------- command palette ---------- */
+var pal=$('#pal'),palIn=$('#palIn'),palList=$('#palList');
+function jump(id){closeDlg(pal);var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth'})}
+var actions=[
+ {l:'How I work',h:'Section',f:function(){jump('work')}},
+ {l:'Stack',h:'Section',f:function(){jump('stack')}},
+ {l:'Code patterns',h:'Section',f:function(){jump('code')}},
+ {l:'Experience',h:'Section',f:function(){jump('experience')}},
+ {l:'Projects',h:'Section',f:function(){jump('projects')}},
+ {l:'Contact',h:'Section',f:function(){jump('contact')}},
+ {l:'Switch theme',h:'Action',f:function(){closeDlg(pal);setTheme(root.getAttribute('data-theme')==='dark'?'light':'dark')}},
+ {l:'Open LinkedIn',h:'Link',f:function(){closeDlg(pal);window.open('https://www.linkedin.com/','_blank','noopener')}},
+ {l:'Copy page link',h:'Action',f:function(){closeDlg(pal);copy(location.href,'Link copied')}}
+];
+function renderPal(q){palList.innerHTML='';
+  actions.filter(function(a){return a.l.toLowerCase().indexOf(q.toLowerCase())>-1}).forEach(function(a){
+    var li=document.createElement('li'),b=document.createElement('button');b.type='button';b.innerHTML=a.l+'<span>'+a.h+'</span>';b.addEventListener('click',a.f);li.appendChild(b);palList.appendChild(li)})}
+function openPal(){palIn.value='';renderPal('');openDlg(pal);setTimeout(function(){palIn.focus()},30)}
+$('#openPal').addEventListener('click',openPal);
+palIn.addEventListener('input',function(){renderPal(palIn.value)});
+palIn.addEventListener('keydown',function(e){var bs=$$('button',palList);
+  if(e.key==='ArrowDown'&&bs[0]){e.preventDefault();bs[0].focus()}
+  if(e.key==='Enter'&&bs[0]){e.preventDefault();bs[0].click()}});
+palList.addEventListener('keydown',function(e){var bs=$$('button',palList),i=bs.indexOf(document.activeElement);
+  if(e.key==='ArrowDown'){e.preventDefault();(bs[i+1]||bs[0]).focus()}
+  if(e.key==='ArrowUp'){e.preventDefault();(i<=0?palIn:bs[i-1]).focus()}});
+document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.open?closeDlg(pal):openPal()}});
+
+/* ---------- nav highlight ---------- */
+var navLinks=$$('.links a');
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)navLinks.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-40% 0px -55% 0px'});
+  $$('main section[id]').forEach(function(s){io.observe(s)});
+}
+
+/* ---------- contact actions ---------- */
+$('#copyBio').addEventListener('click',function(){copy('Sahil Shaikh is a data engineer at Tata Consultancy Services working with SQL, Python, Informatica PowerCenter, Fivetran, Teradata and Databricks. He focuses on ETL, validation, reconciliation and production monitoring.','Bio copied')});
+$('#share').addEventListener('click',function(){
+  if(navigator.share){navigator.share({title:document.title,url:location.href}).catch(function(){})}else copy(location.href,'Link copied')});
+})();
+</script>
+</body>
+</html>
